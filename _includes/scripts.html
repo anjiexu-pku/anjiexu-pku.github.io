@@ -22,9 +22,11 @@
 <!-- Mermaid support -->
 <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', async function() {
+    if (!window.mermaid) return;
+
     mermaid.initialize({
-      startOnLoad: true,
+      startOnLoad: false,
       theme: 'default',
       themeVariables: {
         fontFamily: 'trebuchet ms, verdana, arial, sans-serif;',
@@ -37,22 +39,18 @@
         curve: 'basis'
       }
     });
-    
-    // Find all code blocks with class 'language-mermaid' and replace them with mermaid diagrams
+
     const mermaidBlocks = document.querySelectorAll('code.language-mermaid');
-    mermaidBlocks.forEach((block, index) => {
-      const mermaidCode = block.textContent;
+    mermaidBlocks.forEach(function(block, index) {
       const mermaidDiv = document.createElement('div');
       mermaidDiv.className = 'mermaid';
-      mermaidDiv.textContent = mermaidCode;
+      mermaidDiv.textContent = block.textContent;
       mermaidDiv.id = 'mermaid-' + index;
-      
-      // Replace the code block with mermaid div
+
       block.parentNode.replaceWith(mermaidDiv);
     });
-    
-    // Re-render mermaid diagrams
-    mermaid.init();
+
+    await mermaid.run({ querySelector: '.mermaid' });
   });
 </script>
 
