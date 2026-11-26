@@ -25,6 +25,27 @@ Education
 Publications
 ============
 
+* *SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills* <br/>
+**Anjie Xu**, Zixing Wang, Yifeng Cai, Leye Wang <br/>
+<span class="publication-badge publication-badge--accepted">ICSE 2027 · Accepted 🎉</span><br/>
+[arXiv](https://arxiv.org/abs/2611.26256) | [Code](https://github.com/TankTechnology/SkillBridge)
+
+SkillBridge is a cost-aware multi-agent system for diagnosing and repairing cross-operating-system compatibility defects in agent skills. The camera-ready materials and implementation are available in the public project repository.
+
+<figure class="publication-figure">
+  <a href="https://arxiv.org/abs/2611.26256" aria-label="Open the SkillBridge paper">
+    <img src="https://github.com/TankTechnology/SkillBridge/raw/main/figures/skillbridge-workflow.png" alt="SkillBridge system architecture">
+  </a>
+  <figcaption>System overview · contract construction, static selection, validation, repair, and review</figcaption>
+</figure>
+
+* *Do Protein–Ligand Structure Models Use Ligands as Evidence for Receptor State?* <br/>
+**Anjie Xu**, Fengli Xu <br/>
+<span class="publication-badge publication-badge--award">ICAIS 2026 AI Paper Track · <strong>🎉 Best Paper Award</strong></span>; full paper forthcoming<br/>
+[ICAIS program](https://icais.ai/2026/program/)
+
+This work introduces Multi-State Counterfactual Conformer Matching (MS-CCM), an audit for testing whether protein–ligand structure models use ligand identity to select the corresponding receptor state. The paper received the **🎉 Best Paper Award** at ICAIS 2026; the full paper will be added when the official publication page is available.
+
 * *SkillFab: An Agent-Native Skill Production Platform* <br/>
 **Anjie Xu**, Yifeng Cai, Yi Li, Zixing Wang, Zhiyu Zhang, Jingfan Chen, Ruohan Xu, Leye Wang <br/>
 **Technical Report**, 2026 <br/>
@@ -41,14 +62,24 @@ Leye Wang, Zixing Wang, **Anjie Xu**
 
 SkillTester is an agent-driven benchmark system for evaluating agent skills from both utility and security perspectives. It compares paired baseline and with-skill executions, preserves raw task-level evidence, and generates structured reports that help users judge whether a skill is useful and safe before adoption.
 
-![SkillTester Dashboard](https://github.com/skilltester-ai/skilltester/raw/main/pics/skilltester.png)
+<figure class="publication-figure">
+  <a href="https://arxiv.org/abs/2603.28815" aria-label="Open the SkillTester paper">
+    <img src="https://github.com/skilltester-ai/skilltester/raw/main/pics/skilltester.png" alt="SkillTester dashboard">
+  </a>
+  <figcaption>SkillTester dashboard · paired utility and security evaluation for agent skills</figcaption>
+</figure>
 
 * *ChatPD: An LLM-driven Paper-Dataset Networking System* <br/>
 **Anjie Xu**, Ruiqing Ding, Leye Wang  
 **CCF-A**, KDD 2025 Applied Data Science Track  
 [Paper](https://arxiv.org/abs/2505.22349) | [Code](https://github.com/ChatPD-web/ChatPD) | [Deployed Website](https://chatpd-web.github.io/chatpd-web/) | [Video](https://www.bilibili.com/video/BV1jjt8zwE5f/)
 
-![ChatPD System Architecture](https://github.com/ChatPD-web/ChatPD/raw/main/pic/system_arch.png)
+<figure class="publication-figure">
+  <a href="https://arxiv.org/abs/2505.22349" aria-label="Open the ChatPD paper">
+    <img src="https://github.com/ChatPD-web/ChatPD/raw/main/pic/system_arch.png" alt="ChatPD system architecture">
+  </a>
+  <figcaption>ChatPD system architecture · paper collection, dataset extraction, and paper–dataset networking</figcaption>
+</figure>
 
 <!-- <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin-top: 10px; margin-bottom: 20px;">
   <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=114997917195022&bvid=BV1jjt8zwE5f&cid=31585208959&p=1" 
@@ -92,6 +123,7 @@ Blog
 Awards
 ======
 
+- 2026, **🎉 Best Paper Award**, ICAIS 2026 AI Paper Track, for *Do Protein–Ligand Structure Models Use Ligands as Evidence for Receptor State?* ([official program](https://icais.ai/2026/program/))
 - 2024, **Outstanding Graduate Student**, Northwestern Polytechnical University (西北工业大学优秀毕业生)
 - 2023, **National Special Prize (University Group)**, CCF Sinan Cup Quantum Computing Competition (CCF量子计算司南杯全国高校组特等奖)
 

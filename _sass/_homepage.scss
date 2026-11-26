@@ -28,6 +28,71 @@
   }
 }
 
+.publication-figure {
+  max-width: 720px;
+  margin: 0.9rem 0 1.6rem;
+  padding: 0.5rem 0.5rem 0.65rem;
+  background: linear-gradient(180deg, #fff, #fbfcfd);
+  border: 1px solid $border-color;
+  border-radius: 0.55rem;
+  box-shadow: 0 3px 14px rgba(#000, 0.06);
+
+  > a {
+    display: block;
+    line-height: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    margin: 0;
+    border-radius: 0.3rem;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  figcaption {
+    margin: 0.55rem 0.2rem 0;
+    color: $gray;
+    font-size: 0.78em;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  &:hover img {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(#000, 0.12);
+  }
+}
+
+.publication-badge {
+  display: inline-block;
+  margin: 0.1rem 0 0.15rem;
+  padding: 0.16rem 0.5rem;
+  border: 1px solid mix(#fff, $info-color, 72%);
+  border-radius: 999px;
+  background: mix(#fff, $info-color, 92%);
+  color: mix(#000, $info-color, 22%);
+  font-size: 0.9em;
+  font-weight: 700;
+}
+
+.publication-badge--award {
+  border-color: mix(#fff, #d97706, 68%);
+  background: mix(#fff, #f59e0b, 90%);
+  color: #92400e;
+}
+
+@media (max-width: 480px) {
+  .publication-figure {
+    margin-top: 0.7rem;
+    padding: 0.35rem 0.35rem 0.5rem;
+  }
+
+  .publication-figure figcaption {
+    font-size: 0.74em;
+  }
+}
+
 .project-feature {
   display: grid;
   grid-template-columns: 148px minmax(0, 1fr);
