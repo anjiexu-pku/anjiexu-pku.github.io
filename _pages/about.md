@@ -25,6 +25,16 @@ Education
 Publications
 ============
 
+{% assign texagent = site.publications | where: "url", "/publication/texagentbench/" | first %}
+* *{{ texagent.title }}* <br/>
+{{ texagent.byline }} <br/>
+<span class="publication-badge publication-badge--accepted">{{ texagent.venue }} · Accepted 🎉</span><br/>
+[arXiv]({{ texagent.arxivurl }}) | [Code]({{ texagent.codeurl }}) | [Overview]({{ texagent.url | relative_url }})
+
+{{ texagent.excerpt }}
+
+{% include texagent-workflow.html paper=texagent %}
+
 * *SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills* <br/>
 **Anjie Xu**, Zixing Wang, Yifeng Cai, Leye Wang <br/>
 <span class="publication-badge publication-badge--accepted">ICSE 2027 · Accepted 🎉</span><br/>

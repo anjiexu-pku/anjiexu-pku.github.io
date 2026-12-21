@@ -40,6 +40,9 @@
 
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif post.collection == 'publications' and post.accepted %}
+          <p>{{ post.byline | markdownify | remove: '<p>' | remove: '</p>' }}<br>
+          <span class="publication-badge publication-badge--accepted">{{ post.venue }} · Accepted 🎉</span></p>
         {% elsif post.collection == 'publications' %}
           <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.date %}
@@ -66,8 +69,9 @@
       <p><a href="{{ post.slidesurl }}">Download Slides</a></p>
     {% endif %}
 
-    {% if post.projecturl or post.codeurl %}
+    {% if post.arxivurl or post.projecturl or post.codeurl %}
       <p>
+        {% if post.arxivurl %}<a href="{{ post.arxivurl }}">arXiv</a>{% if post.projecturl or post.codeurl %} | {% endif %}{% endif %}
         {% if post.projecturl %}<a href="{{ post.projecturl }}">Project Page</a>{% endif %}
         {% if post.projecturl and post.codeurl %} | {% endif %}
         {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
